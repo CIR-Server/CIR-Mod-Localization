@@ -1,0 +1,10 @@
+{
+  "block.create_flight_control.smart_vector_engine_extension": "智能矢量推进器延伸段",
+  "config.create_flight_control.pocket_sized": "袖珍化（Pocket Sized）",
+  "config.create_flight_control.pocket_sized.keep_original_maximum_thrust.tooltip": "刚体被 Pocket Sized 缩小后，飞控计算机控制的智能矢量推进器仍保留原有的最大推力设置。",
+  "create_flight_control.debug.mouse_flight": "鼠标飞行控制",
+  "item.create_flight_control.smart_vector_thruster_exhaust_item": "智能矢量推进器尾焰",
+  "itemGroup.create_flight_control.main": "机械动力：飞控学",
+  "screen.create_flight_control.title_config": "机械动力：飞控学",
+  "tooltip.create_flight_control.flight_control_tool_gun.line.9": "支持机械动力的流体储罐、推进工程的铂流体储罐和末影传输的末影流体储罐，最远距离为 2 格。"
+}

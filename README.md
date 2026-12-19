@@ -2,19 +2,19 @@
 
 <img src="pack.png" width="160" alt="CIR localization pack icon">
 
-**Minecraft: Java Edition 1.21.1 · v1.4 · 资源包格式 / Pack format 34**
+**Minecraft: Java Edition 1.21.1 · v1.5 · 资源包格式 / Pack format 34**
 
 现有包内署名 / Existing pack credits: **Safe_Saffawa & Real_Infinistar**
 
 ## 中文简介
 
-为 CIR 整合包维护的中文补译、译名修订和模组指南资源包。当前仓库保留 **61 个资源命名空间**，含 **89 份语言文件**及 **289 份指南相关文件**；其中 **持续支持 35 项，暂缓支持 24 项，可能将会支持 2 项**。持续维护范围包括 AE2 及附属指南、机械动力及在用附属、幽邃黑暗、神化系列、灾变、FTB Quests 等；新生魔艺、植物魔法相关历史资源及其他暂缓条目见下方支持状态表。
+为 CIR 整合包维护的中文补译、译名修订和模组指南资源包。当前仓库保留 **63 个资源命名空间**，含 **91 份语言文件**及 **289 份指南相关文件**；其中 **持续支持 37 项，暂缓支持 24 项，可能将会支持 2 项**。持续维护范围包括 AE2 及附属指南、机械动力及在用附属、幽邃黑暗、神化系列、灾变、FTB Quests 等；新生魔艺、植物魔法相关历史资源及其他暂缓条目见下方支持状态表。
 
 覆盖范围以本仓库实际文件为准：部分模组只包含少量补译或译名覆盖，不代表所有模组均已完整汉化。资源目录中的旧命名空间也单独计数，因此命名空间数量不等于独立模组数量。
 
 ### 安装
 
-1. 从 [Releases](https://github.com/CIR-Server/CIR-Mod-Localization/releases/latest) 下载 `CIR-Mod-Localization-Pro-v1.4.zip`。
+1. 从 [Releases](https://github.com/CIR-Server/CIR-Mod-Localization/releases/latest) 下载 `CIR-Mod-Localization-Pro-v1.5.zip`。
 2. 放入实例的 `resourcepacks` 文件夹，保持 ZIP 格式，在游戏中启用，并置于需要覆盖的资源包上方。
 3. 切换为简体中文，按 F3+T 重载资源或重新启动游戏。
 
@@ -28,13 +28,13 @@
 
 ## English introduction
 
-A Chinese localization resource pack maintained for the CIR modpack, containing translation additions, terminology corrections and localized mod guides. The repository retains **61 resource namespaces**, with **89 language files** and **289 guide-related files**: **35 entries are actively supported, 24 are on hold, and 2 have potential future support**. Active coverage includes AE2 and addon guides, Create and currently used addons, Deeper and Darker, Apotheosis and addons, Cataclysm, FTB Quests and more. Historical Ars/Botania-related content and other on-hold entries are identified in the support-status table below.
+A Chinese localization resource pack maintained for the CIR modpack, containing translation additions, terminology corrections and localized mod guides. The repository retains **63 resource namespaces**, with **91 language files** and **289 guide-related files**: **37 entries are actively supported, 24 are on hold, and 2 have potential future support**. Active coverage includes AE2 and addon guides, Create and currently used addons, Deeper and Darker, Apotheosis and addons, Cataclysm, FTB Quests and more. Historical Ars/Botania-related content and other on-hold entries are identified in the support-status table below.
 
 Coverage varies by namespace. Some entries are small translation overrides rather than complete translations. Legacy namespaces are listed separately, so the namespace total is not the number of distinct mods. See the inventory below for the actual shipped files.
 
 ### Installation
 
-1. Download `CIR-Mod-Localization-Pro-v1.4.zip` from [Releases](https://github.com/CIR-Server/CIR-Mod-Localization/releases/latest).
+1. Download `CIR-Mod-Localization-Pro-v1.5.zip` from [Releases](https://github.com/CIR-Server/CIR-Mod-Localization/releases/latest).
 2. Keep the ZIP intact, place it in the instance's `resourcepacks` folder, enable it, and put it above packs whose translations should be overridden.
 3. Select Simplified Chinese, then reload resources with F3+T or restart Minecraft.
 
@@ -52,7 +52,7 @@ Original authors and joint contributors can be added to [CONTRIBUTORS.md](CONTRI
 
 Support follows **the mods used on the CIR server and this localization project's maintenance plans**. Entries are ordered by active support, on-hold support and potential future support. Existing historical translations remain in the pack.
 
-**Mekanism 及相关模组不再支持。** 当前资源包未包含独立的 Mekanism 资源命名空间，因此不额外计入下面 61 项资源清单。 / **Mekanism and related mods are no longer supported.** No separate Mekanism namespace is shipped in this pack, so that historical family is not an extra entry in the 61-namespace inventory below.
+**Mekanism 及相关模组不再支持。** 当前资源包未包含独立的 Mekanism 资源命名空间，因此不额外计入下面 63 项资源清单。 / **Mekanism and related mods are no longer supported.** No separate Mekanism namespace is shipped in this pack, so that historical family is not an extra entry in the 63-namespace inventory below.
 
 | 模组／项目 / Mod or project | 状态 / Status | 理由 / Reason |
 |---|---|---|
@@ -81,7 +81,9 @@ Support follows **the mods used on the CIR server and this localization project'
 | Expanded Delight<br>`expandeddelight` | **持续支持 / Active** | 服务器包含本模组。 / Included on the CIR server. |
 | ExtendedAE (legacy resource namespace)<br>`expatternprovider` | **持续支持 / Active** | 服务器包含本模组。 / Included on the CIR server. |
 | ExtendedAE<br>`extendedae` | **持续支持 / Active** | 服务器包含本模组。 / Included on the CIR server. |
-| Create: Extra Gauges<br>`extra_gauges` | **持续支持 / Active** | 服务器包含本模组。 / Included on the CIR server. |
+| 机械动力：飞控学 / Create: Flight Control<br>`create_flight_control` | **持续支持 / Active** | 0.9.0，智能矢量推进器延伸段、飞控界面及设置。 / Vector thruster extension, menus and settings. |
+| 机械动力：更多仪表 / Create: Extra Gauges<br>`extra_gauges` | **持续支持 / Active** | 2.4.0，新增仪表、数值设置及思索场景。 / New gauges, control panels and Ponder scenes. |
+| 机械动力：推进工程 / Create Propulsion: Simulated<br>`createpropulsion` | **持续支持 / Active** | 2.1，激光雷达、推进器、流体、物品提示及思索场景。 / Lidar, thrusters, fluids, tooltips and Ponder scenes. |
 | FTB Quests<br>`ftbquests` | **持续支持 / Active** | 服务器包含本模组。 / Included on the CIR server. |
 | Infernal Mobs<br>`infernalmobs` | **持续支持 / Active** | 服务器包含本模组。 / Included on the CIR server. |
 | Create: Interiors<br>`interiors` | **持续支持 / Active** | 服务器包含本模组。 / Included on the CIR server. |
@@ -121,7 +123,7 @@ Support follows **the mods used on the CIR server and this localization project'
 ## 打包 / Build
 
 运行 / Run `python tools/build_pack.py` with Python 3.
-输出 / Output: `dist/CIR-Mod-Localization-Pro-v1.4.zip`.
+输出 / Output: `dist/CIR-Mod-Localization-Pro-v1.5.zip`.
 
 首次公开发布仅修正一处 AE2 语言文件末尾逗号，并更新发布说明与资源包显示版本；已有译文、指南与图片保持原内容。
 The first public release removes a trailing comma from one AE2 language file and updates publication metadata; existing translation wording, guides and images are preserved.
